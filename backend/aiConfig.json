@@ -1,0 +1,9 @@
+{
+  "provider": "custom",
+  "apiKey": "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",
+  "baseUrl": "https://integrate.api.nvidia.com/v1",
+  "model": "meta/llama-3.1-8b-instruct",
+  "apiKeys": {
+    "custom": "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"
+  }
+}

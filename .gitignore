@@ -22,3 +22,22 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Backend environment
+backend/.env
+
+# Backend logs
+backend/logs/
+
+frontend/node_modules/
+frontend/dist/
+frontend/node_modules - Copy/
+frontend/dist - Copy/

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+
+/* Premium Light Scrollbars (Canva style) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f5f7;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Canva styling classes */
+.canva-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.canva-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+/* Magic AI glowing gradient classes */
+.magic-ai-gradient {
+  background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 50%, #3b82f6 100%);
+}
+
+.magic-ai-button {
+  background: linear-gradient(135deg, #6d28d9 0%, #be185d 50%, #1d4ed8 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(190, 24, 93, 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+}
+
+.magic-ai-button:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
+  filter: brightness(1.08);
+}
+
+.magic-ai-button:active:not(:disabled) {
+  transform: translateY(0px) scale(0.98);
+}
+
+/* Sleek hidden connection handles: visible only on hover, select, or when dragging a connection */
+.react-flow__handle {
+  opacity: 0 !important;
+  transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out !important;
+  width: 12px !important;
+  height: 12px !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 30 !important;
+}
+
+.react-flow__handle-left {
+  left: 0 !important;
+}
+
+.react-flow__handle-right {
+  left: 100% !important;
+}
+
+.react-flow__handle-top {
+  top: 0 !important;
+}
+
+.react-flow__handle-bottom {
+  top: 100% !important;
+}
+
+.react-flow__node:hover .react-flow__handle,
+.react-flow__node.selected .react-flow__handle,
+.react-flow__handle.connecting,
+.react-flow__handle-connecting,
+.react-flow__connectionindicator .react-flow__handle {
+  opacity: 1 !important;
+}
+
+.react-flow__node-textNode,
+.react-flow__node-textNode.selected,
+.react-flow__node-textNode:hover,
+.react-flow__node-textNode:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
